@@ -1,0 +1,27 @@
+{
+  "name": "cleanscan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CleanScan: ID, OCR & Sign PDF - 100% offline document scanner, 2-side 1:1 ID A4 composer, Vision OCR, and PDF eSign.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5195 --host",
+    "build": "vite build",
+    "preview": "vite preview --port 5195",
+    "test": "node scripts/selftest.ts",
+    "ios:open": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "com.luckstone.cleanscan",
+  "appName": "CleanScan",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "never"
+  }
+}
