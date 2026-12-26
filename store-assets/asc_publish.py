@@ -50,18 +50,18 @@ EU_TERRITORIES = {
 
 APP_INFO_LOCS = {
     "en-US": {
-        "name": "CleanScan: ID, OCR & Sign PDF",
-        "subtitle": "2-Side ID A4, OCR & eSign",
+        "name": "PDF Scanner & OCR - CleanScan",
+        "subtitle": "2-Side ID Card A4, Sign & CSV",
         "privacyPolicyUrl": PRIVACY_URL,
     },
     "zh-Hans": {
-        "name": "CleanScan: 证件扫描与PDF签字",
-        "subtitle": "证件正反拼页、离线OCR与无水印PDF",
+        "name": "PDF扫描仪与文字识别 - CleanScan",
+        "subtitle": "身份证正反拼A4、去阴影与手写签字",
         "privacyPolicyUrl": PRIVACY_URL,
     },
     "zh-Hant": {
-        "name": "CleanScan: 證件掃描與PDF簽署",
-        "subtitle": "證件正反拼頁、離線OCR與無浮水印PDF",
+        "name": "PDF掃描器與文字辨識 - CleanScan",
+        "subtitle": "證件正反拼A4、去陰影與手寫簽署",
         "privacyPolicyUrl": PRIVACY_URL,
     },
 }
@@ -88,7 +88,7 @@ Replace expensive $49.99/yr cloud scanner subscriptions with one simple offline 
 • Signed PDF Export & Unlimited Vault: Export handwritten signed PDFs with date stamps and store unlimited local documents privately on your device.""",
     },
     "zh-Hans": {
-        "keywords": "扫描王,PDF扫描,身份证拼页,防盗水印,拍照识字,OCR,Excel表格,手写签字,去阴影,离线扫描",
+        "keywords": "扫描仪,合同扫描,PDF扫描,身份证拼页,防盗水印,拍照识字,OCR,Excel表格,手写签字,去阴影,离线扫描",
         "promotionalText": "纯离线不传图、零广告无订阅！单页免费导出无水印高清PDF，支持身份证正反1:1拼A4加防盗水印、离线OCR识字导表与PDF手写签字。",
         "description": """在手机本地 100% 离线把合同、发票小票和证件正反面扫描成清晰纯净的 PDF，绝不上传任何敏感文件到云端，免登录零广告。
 
@@ -103,7 +103,7 @@ Replace expensive $49.99/yr cloud scanner subscriptions with one simple offline 
 • PDF 手写电子签字与无限文档库：手写签名叠加今日日期并导出签字版 PDF，本机离线无限存储重要扫描件。""",
     },
     "zh-Hant": {
-        "keywords": "掃描王,PDF掃描,身分證拼頁,防盜浮水印,拍照識字,OCR,Excel表格,手寫簽署,去陰影,離線掃描",
+        "keywords": "掃描器,合約掃描,PDF掃描,身分證拼頁,防盜浮水印,拍照識字,OCR,Excel表格,手寫簽署,去陰影,離線掃描",
         "promotionalText": "100% 本機離線不上傳、零廣告免訂閱！單頁免費匯出無浮水印高畫質 PDF，支援證件正反 1:1 拼 A4 加安全浮水印、離線 OCR 匯表與 PDF 簽署。",
         "description": """於手機本機 100% 離線將合約、收據與證件正反面掃描為清晰純淨的 PDF，絕不上傳任何敏感影像至雲端，免註冊零廣告。
 
